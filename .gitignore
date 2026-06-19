@@ -1,0 +1,62 @@
+# ============================================================
+# Sentinel Damage Assessment — .gitignore
+# ============================================================
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# ---- Jupyter Notebook ----
+.ipynb_checkpoints/
+
+# ---- Virtual Environments ----
+venv/
+env/
+.env/
+.venv/
+conda-env/
+
+# ---- IDE ----
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# ---- OS Files ----
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---- Large Dataset Files (download separately) ----
+final_modal/xBD/
+final_modal/xBD_sliced/
+*.npy
+*.npz
+
+# ---- Large Model Weights (use Git LFS or download separately) ----
+model/best_model.pth
+model/best_model_v2.pth
+final_modal/building-damage-assessment-cnn-siamese/models/model_best.pth.tar
+
+# ---- Large Evaluation CSVs ----
+final_modal/building-damage-assessment-cnn-siamese/my_outputs/infer/evals/confusion_mtrx_*.csv
+
+# ---- TensorBoard Logs ----
+final_modal/building-damage-assessment-cnn-siamese/my_outputs/infer/logs/
+final_modal/building-damage-assessment-cnn-siamese/my_outputs/infer/output/
+
+# ---- Inference prediction PNGs (regenerable) ----
+final_modal/xBD_sliced/raw/train/predictions/
+
+# ---- Temporary / Scratch ----
+*.tmp
+*.log
+*.bak
